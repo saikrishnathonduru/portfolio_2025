@@ -7,36 +7,40 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Inter var', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        title: ['Manrope', 'Inter var', 'ui-sans-serif', 'system-ui'],
+        sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        title: ['Plus Jakarta Sans', 'Manrope', 'Inter', 'ui-sans-serif', 'system-ui'],
+        serif: ['Newsreader', 'Georgia', 'serif'],
         mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
       },
-      typography: {
-        DEFAULT: {
-          css: {
-            maxWidth: '65ch',
-            color: 'var(--tw-prose-body)',
-            lineHeight: '1.75',
-          },
+      colors: {
+        canvas: '#FAF7F2',
+        sand: '#F2EDE4',
+        ink: {
+          DEFAULT: '#1C1917',
+          secondary: '#57534E',
+          muted: '#78716C',
         },
+        clay: {
+          DEFAULT: '#C05E26',
+          hover: '#A64E1C',
+          soft: 'rgba(204, 107, 50, 0.11)',
+        },
+        amberwarm: '#E89B54',
       },
       animation: {
-        'gradient-x': 'gradient-x 15s ease infinite',
-        'fade-in': 'fade-in 0.8s ease-out forwards',
-        'fade-in-delayed': 'fade-in 0.8s ease-out 0.3s forwards',
+        'orb-drift': 'orb-drift 14s ease-in-out infinite',
+        'fade-in': 'fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'fade-in-delayed': 'fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards',
       },
       keyframes: {
-        'gradient-x': {
-          '0%, 100%': { 'background-position': '0% 50%' },
-          '50%': { 'background-position': '100% 50%' },
+        'orb-drift': {
+          '0%, 100%': { transform: 'translate(0px, 0px) scale(1)' },
+          '50%': { transform: 'translate(20px, -18px) scale(1.05)' },
         },
         'fade-in': {
-          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '0%': { opacity: '0', transform: 'translateY(16px)' },
           '100%': { opacity: '1', transform: 'translateY(0)' },
         },
-      },
-      backgroundSize: {
-        'size-200': '200% 200%',
       },
     },
   },
@@ -44,20 +48,20 @@ export default {
   daisyui: {
     themes: [{
       light: {
-        "primary": "#6366f1",
-        "primary-focus": "#4f46e5",
+        "primary": "#C05E26",
+        "primary-focus": "#A64E1C",
         "primary-content": "#ffffff",
-        "secondary": "#ec4899",
-        "secondary-focus": "#db2777",
+        "secondary": "#E89B54",
+        "secondary-focus": "#D4833B",
         "secondary-content": "#ffffff",
-        "accent": "#37cdbe",
-        "accent-focus": "#2aa79b",
+        "accent": "#0D9488",
+        "accent-focus": "#0F766E",
         "accent-content": "#ffffff",
-        "neutral": "#3d4451",
-        "base-100": "#ffffff",
-        "base-200": "#f9fafb",
-        "base-300": "#f3f4f6",
-        "base-content": "#1f2937",
+        "neutral": "#1C1917",
+        "base-100": "#FAF7F2",
+        "base-200": "#F2EDE4",
+        "base-300": "#E7E0D3",
+        "base-content": "#1C1917",
       }
     }],
   }
