@@ -178,10 +178,10 @@
             </div>
             <a
               href="#projects"
-              class="glass-pill px-3 py-1.5 rounded-full text-xs font-semibold text-clay hover:bg-white/85 transition shrink-0 inline-flex items-center gap-1"
+              class="group glass-pill px-3 py-1.5 rounded-full text-xs font-semibold text-clay hover:bg-white/85 transition shrink-0 inline-flex items-center gap-1"
             >
               <span>Builds</span>
-              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="w-3.5 h-3.5 shrink-0 arrow-icon arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 5v14M19 12l-7 7-7-7" />
               </svg>
             </a>

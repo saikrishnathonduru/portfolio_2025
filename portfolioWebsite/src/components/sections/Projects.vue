@@ -73,11 +73,11 @@
               :href="flagshipProject.url"
               target="_blank"
               rel="noopener"
-              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-white text-xs font-semibold shadow-sm hover:opacity-95 transition"
+              class="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-white text-xs font-semibold shadow-sm hover:opacity-95 hover:-translate-y-0.5 transition-all duration-300"
               style="background: linear-gradient(135deg, #B85A24, #D6763C);"
             >
               <span>Visit Parlumina Live</span>
-              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="w-3.5 h-3.5 shrink-0 arrow-icon arrow-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M7 17L17 7M7 7h10v10" />
               </svg>
             </a>

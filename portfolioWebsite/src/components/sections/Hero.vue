@@ -84,11 +84,11 @@ onUnmounted(() => {
         <div class="flex flex-wrap items-center gap-3 pt-2">
           <a
             href="#projects"
-            class="px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-white shadow-md hover:opacity-95 hover:-translate-y-0.5 transition-all duration-300 inline-flex items-center gap-2"
+            class="group px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-white shadow-md hover:opacity-95 hover:-translate-y-0.5 transition-all duration-300 inline-flex items-center gap-2"
             style="background: linear-gradient(135deg, #B85A24, #D6763C);"
           >
             <span>See my work</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-4 h-4 shrink-0 arrow-icon arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 5v14M19 12l-7 7-7-7" />
             </svg>
           </a>
@@ -97,10 +97,10 @@ onUnmounted(() => {
             href="https://www.parlumina.ch/en/"
             target="_blank"
             rel="noopener"
-            class="glass-pill px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-ink hover:bg-white/85 hover:-translate-y-0.5 transition-all duration-300 inline-flex items-center gap-2"
+            class="group glass-pill px-6 py-3 rounded-full text-xs sm:text-sm font-semibold text-ink hover:bg-white/85 hover:-translate-y-0.5 transition-all duration-300 inline-flex items-center gap-2"
           >
             <span>Try Parlumina</span>
-            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-4 h-4 shrink-0 arrow-icon arrow-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M7 17L17 7M7 7h10v10" />
             </svg>
           </a>

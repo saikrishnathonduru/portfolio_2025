@@ -57,19 +57,19 @@
             href="https://www.parlumina.ch/en/"
             target="_blank"
             rel="noopener"
-            class="glass-pill-clay px-3 py-1 rounded-full font-semibold hover:opacity-85 transition inline-flex items-center gap-1"
+            class="group glass-pill-clay px-3 py-1 rounded-full font-semibold hover:opacity-85 transition inline-flex items-center gap-1"
           >
             <span>Parlumina</span>
-            <svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-3 h-3 shrink-0 arrow-icon arrow-ne" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M7 17L17 7M7 7h10v10" />
             </svg>
           </a>
           <a
             href="#home"
-            class="glass-pill px-3 py-1 rounded-full text-ink font-semibold hover:bg-white/80 transition inline-flex items-center gap-1"
+            class="group glass-pill px-3 py-1 rounded-full text-ink font-semibold hover:bg-white/80 transition inline-flex items-center gap-1"
           >
             <span>Top</span>
-            <svg class="w-3 h-3 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="w-3 h-3 shrink-0 arrow-icon arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 19V5M5 12l7-7 7 7" />
             </svg>
           </a>

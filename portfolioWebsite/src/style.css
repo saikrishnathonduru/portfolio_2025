@@ -139,6 +139,28 @@ body {
     border-color: var(--clay);
     box-shadow: 0 0 0 3px rgba(204, 107, 50, 0.14);
   }
+
+  /* Directional Spring Micro-Interactions for Button Arrows */
+  .arrow-icon {
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  .group:hover .arrow-ne {
+    transform: translate(3px, -3px);
+  }
+
+  .group:hover .arrow-right {
+    transform: translateX(4px);
+  }
+
+  .group:hover .arrow-down {
+    transform: translateY(3px);
+  }
+
+  .group:hover .arrow-up {
+    transform: translateY(-3px);
+  }
 }
 
 /* Custom Slim Warm Scrollbar */
